@@ -1,0 +1,11 @@
+sku,name,name_en,brand,category,mpn,identifiers
+TRY-001,فلتر زيت تجريبي,Demo oil filter,EXAMPLE FILTERS,الفلاتر,0001-OIL,TRY-OE-100|991000000001
+TRY-002,فلتر هواء تجريبي,Demo air filter,EXAMPLE FILTERS,الفلاتر,0002-AIR,TRY-OE-200|991000000002
+TRY-003,طقم فحمات أمامي تجريبي,Demo front pads,EXAMPLE BRAKES,الفرامل,0003-PAD,TRY-OE-300|991000000003
+TRY-004,طقم فحمات علامة ثانية تجريبي,Other brand pads,SECOND BRAKES,الفرامل,0003-PAD,TRY-OE-300|991000000004
+TRY-005,مساعد أمامي تجريبي,Demo front shock,EXAMPLE RIDE,التعليق,0005-SHK,TRY-OE-500|991000000005
+TRY-006,بوجي إشعال تجريبي,Demo spark plug,EXAMPLE IGNITION,الكهرباء,0006-SPK,TRY-OE-600|991000000006
+TRY-007,سير محرك تجريبي,Demo engine belt,EXAMPLE DRIVE,المحرك,0007-BLT,TRY-OE-700|991000000007
+TRY-008,حساس تجريبي,Demo sensor,EXAMPLE SENSORS,الكهرباء,0008-SNS,TRY-OE-800|991000000008
+TRY-009,فلتر وقود تجريبي,Demo fuel filter,EXAMPLE FILTERS,الفلاتر,0009-FUE,TRY-OE-900|991000000009
+TRY-010,قطعة بصفر بادئ تجريبية,Leading zero demo,EXAMPLE PARTS,متفرقات,000010-A,TRY-OE-010|991000000010
